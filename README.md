@@ -4,6 +4,8 @@ My projects in computer vision, 3D printing, remote sensing and LLMs.
 
 **Open the gallery: https://ashe-many.github.io/Insight-Gallery/**
 
+★ Reinforcement learning for reasoning LLMs (new)
+
 1. E-Lake: watching swimmers with a drone
 2. Temperature prediction in 3D printing
 3. Stiffer 3D-printed parts by Hamilton-Jacobi skeletonization

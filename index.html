@@ -47,6 +47,10 @@
   details.part[open] .peek { display: none; }
   @media (max-width: 560px) { .peek { width: 84px; height: 52px; } }
   @media (prefers-reduced-motion: reduce) { .peek img { transition: none; } }
+  .new { display: inline-block; vertical-align: middle; margin-left: 8px; font: 700 11px var(--mono); letter-spacing: .06em;
+    color: #fff; background: #c2410c; border-radius: 999px; padding: 2px 8px; position: relative; top: -2px; }
+  .new small { font-weight: 500; opacity: .85; letter-spacing: 0; margin-left: 4px; }
+  details.part.fresh { border: 2px solid #c2410c; box-shadow: 0 0 0 3px #c2410c22; }
   .chev { flex: none; color: var(--muted); transition: transform .2s; }
   details.part[open] .chev { transform: rotate(90deg); }
   .body { padding: 6px 22px 20px; }
@@ -81,6 +85,14 @@
   <button type="button" id="openAll">Open all</button>
   <button type="button" id="closeAll">Close all</button>
 </div>
+
+<details class="part fresh" id="rl-llm">
+<summary><span class="num" style="background:#c2410c">★</span><span class="ttl"><b>Reinforcement learning for reasoning LLMs<span class="new">NEW</span></b><span class="tags"><span>REINFORCE</span><span>PPO</span><span>GRPO</span><span>Qwen</span></span></span><span class="peek" aria-hidden="true"><img src="Figs/thumbs/rl-llm.jpg" alt="" loading="lazy"></span><span class="chev" aria-hidden="true">▶</span></summary>
+<div class="body">
+<p>The RL methods used to fine-tune reasoning LLMs, from REINFORCE to PPO and GRPO, shown on one shared example.</p>
+<figure><img src="Figs/rl_methods.gif" width="800" loading="lazy" alt="Animated: how REINFORCE, RLOO, PPO and GRPO weight an answer"></figure>
+</div>
+</details>
 
 <details class="part" id="e-lake">
 <summary><span class="num">1</span><span class="ttl"><b>E-Lake: watching swimmers with a drone</b><span class="tags"><span>3D simulation</span><span>Mask R-CNN</span><span>Qt / C++</span></span></span><span class="peek" aria-hidden="true"><img src="Figs/thumbs/e-lake.jpg" alt="" loading="lazy"></span><span class="chev" aria-hidden="true">▶</span></summary>
